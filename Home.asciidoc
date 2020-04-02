@@ -2,10 +2,10 @@ Welcome to the WA3P-CSPlayer wiki!
 
 WA3P-CSPlayer is not the final name!
 
+Link to Java Edition: https://github.com/DEV0002/WA3P-JPlayer[WA3P-JPlayer]
+
 Table of Contents
 
     * https://github.com/GamingLiamStudios/WA3P-CSPlayer/wiki/Version-Log[Version Log]
-
-https://github.com/DEV0002/WA3P-JPlayer[WA3P-JPlayer]
 
 More Documentation about the format to come
